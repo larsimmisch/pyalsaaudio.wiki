@@ -6,7 +6,7 @@
 - update documentation `cd doc; make publish`
 - generate source distribution: `python3 setup.py sdist`
 - upload to PyPI `python3 -m twine upload -r pypi dist/*`
-    - user is `__token__`, use the API token as the password
+    - username is `__token__`, use the API token as the password
 - push the tag `git push origin <version>`
 
 ## ALSA Documentation
