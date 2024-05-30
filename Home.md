@@ -1,6 +1,6 @@
 ## Preparing a release:
 
-- update `CHANGES`
+- update `CHANGES.md`
 - set version number `version` in `setup.py`
 - create a tag (`version`)
 - update documentation `cd doc; make publish`
